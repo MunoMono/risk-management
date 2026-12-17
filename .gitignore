@@ -26,3 +26,9 @@ Thumbs.db
 package-lock.json
 yarn.lock
 pnpm-lock.yaml
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
+!.env.sample
